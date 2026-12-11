@@ -5,55 +5,80 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="Description" content="website portfolio of a junior business analytic">
         <meta name="Keywords" content="junior busness analytic, find a junior, portfolio of a junior business analytic, business analytis.">
-        <meta name="Copyright" content="&copy;Veronika Fatykhava, Группа: 60122, Специальность: Электронный бизнес">
+        <meta name="Copyright" content="CopyrightVeronika Fatykhava, Группа: 60122, Специальность: Электронный бизнес">
         <meta name="author" content="Veronika Fatykhava">
-        <title>Junior Business analytic</title>
-        <link rel="icon" href="./assets/images/favicon.png" type="image/png+xml">
+        <title>Junior Business analyst</title>
+        <link rel="icon" href="./assets/images/favicon.png" type="image/png">
         <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
       <link rel="stylesheet" href="./css/all.min.css">
 <link rel="stylesheet" href="./styles/main.css">
-        <script src="scripts/main.js"></script>
+        
 </head>
+<body>
 <div class="hero-wrapper">
     <div class="hero-card">
     <header class="card-header">
     <a class="logo" href="#">VERONIKA FATYKHAVA</a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+  <label for="menu-toggle" class="burger-btn" aria-label="Toggle menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </label>
+    <nav class="main-nav">
         <ul class="nav-links">
-            <li><a href="#">home</a></li>
-            <li><a href="#">about</a></li>
-            <li><a href="#">portfolio</a></li>
+            <li><a href="#about">about</a></li>
+          <li><a href="#skills">skills</a></li>
+          <li><a href="#experience">experience</a></li>
+          <li><a href="#portfolio">portfolio</a></li>
         </ul>
+        </nav>
         </header>
-    <section class="hero-body">
+    <section id="hero" class="hero-body">
         <div class="text-col">
-        <p class="subtitle"></i>juniour business analyst</p>
-    <h1 class="title">VERONIKA
-        FATYKHAVA</h1>
-    <p class="description">Turning complex business problems into clear, actionable solutions. I bridge the gap between stakeholders and technical teams through data-driven insights and structured requirements.</p>
-   </div>
+        <p class="subtitle">junior business analyst</p>
+    <h1 class="title">VERONIKA<br>FATYKHAVA</h1>
+    <p class="description">
+      Turning complex business problems into clear, actionable solutions.<span class="hide-mobile"> I bridge the gap between stakeholders and technical teams through data-driven insights and structured requirements.</span>
+    </p>
+     <div class="hero-actions">
+    <a href="#contact" class="btn-primary">Contact me</a>
+    <a href="#portfolio" class="btn-outline">View portfolio</a>
+  </div>
+   <div class="hero-socials">
+    <a href="https://t.me" target="_blank" aria-label="Telegram">
+      <i class="fa-brands fa-telegram"></i>
+    </a>
+    <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn">
+      <i class="fa-brands fa-linkedin-in"></i>
+    </a>
+    <a href="https://github.com" target="_blank" aria-label="GitHub">
+      <i class="fa-brands fa-github"></i>
+    </a>
+  </div>
+  </div>
    <div class="img-col">
     <img src="./assets/images/hero-img.png" alt="Veronika Fatykhava">
     </div>
 </section>
-</div>
-</div>
+    </div>
+    </div>
      <main class="regular-content">
     <section id="about" class="section">
       <h2>about me</h2>
-      <div class="about-me-text">
-      <p>Hi! I'm Veronica, an inspiring Business Analyst with a strong foundation
-         in data analysis<br> and a passion for structured problem-solving.</p>
-      <p>I excel at gathering requirements, creating clear process diagrams, <br>
+      <div class="about-card">
+      <p class="about-lead">Hi! I'm Veronica, an aspiring Business Analyst with a strong foundation
+         in data analysis and a passion for structured problem-solving.</p>
+      <p>I excel at gathering requirements, creating clear process diagrams, 
          and facilitating communication between business and tech teams.
-         <br> I'm eager to bring my analytical mindset and attention to detail to a dynamic team <br> and to help build products that users love.</p>
+          I'm eager to bring my analytical mindset and attention to detail to a dynamic team  and to help build products that users love.</p>
       </div>
     </section>
-      
-      <section id="about" class="section">
+      <section id="skills" class="section">
         <h2>skills</h2>
-      <ul>
+      <ul class="skills-list">
         <li>Requirements Analysis & Documentation</li>
          <li>SQL & Data Analysis</li>
           <li>Excel / Google Sheets (Advanced)</li>
@@ -66,9 +91,9 @@
                  <li>SWOT & Gap Analysis</li>
       </ul>
 </section>
-<section id="about" class="section">
+<section id="experience" class="section">
       <h2>experience</h2>
-    
+  <div class="table-card">
       <table class="experience-table">
         <thead>
             <tr>
@@ -80,82 +105,154 @@
         <tbody>
             <tr>
                 <td class="period">2026 - now</td>
-                <td><p class="table-bold">Business analysis courses</p>
-                <p class="badge badge-study">Learning</p></td>
+                <td><strong>Business analysis courses</strong>
+                <span class="badge badge-study">Learning</span></td>
                 <td>Business Analyst (requirements analysis, process analysis, documentation)</td>
             </tr>
             <tr>
                 <td class="period">2024 - now</td>
-                <td><p class="table-bold">Rakuten Viber</p>
-                <p class="badge badge-work">Work experience</p></td>
+                <td><strong>Rakuten Viber</strong>
+                <span class="badge badge-work">Work experience</span></td>
                 <td>Validation Specialist (data verification and validation, quality control)</td>
             </tr>
             <tr>
                 <td class="period">2024 – now</td>
-                <td><p class="table-bold">Web development and design courses</p>
-                <p class="badge badge-study">Learning</p></td>
+                <td><strong>Web development and design courses</strong>
+                <span class="badge badge-study">Learning</span></td>
                 <td>Web design (UI/UX) and frontend layout (HTML5, CSS3)</td>
             </tr>
             <tr>
                 <td class="period">2023 - 2024</td>
-                <td><p class="table-bold">PocketFinance</p>
-                <p class="badge badge-work">Work experience</p></td>
+                <td><strong>PocketFinance</strong>
+                <span class="badge badge-work">Work experience</span></td>
                 <td>Customer Support Specialist & SMM (user support, social media management)</td>
             </tr>
             <tr>
-                <td class="period">2028 – 2023</td>
-                <td><p class="table-bold">Minsk State Linguistic University</p>
-                <p class="badge badge-edu">Gradueted</p></td>
+                <td class="period">2018 – 2023</td>
+                <td><strong>Minsk State Linguistic University</strong>
+                <span class="badge badge-edu">Graduated</span></td>
                 <td>Linguist, English language teacher</td>
             </tr>
         </tbody>
       </table>
+      </div>
       </section>
-
     <section id="portfolio" class="section">
       <h2>portfolio</h2>
-      <p>Галерея работ, контакты, футер и любые другие блоки.</p>
-    </section>
+      <div class="portfolio-grid">
+    <article class="project-card">
+      <div class="project-img">
+        <img src="./assets/images/project-1.png" alt="Figma UI Prototype">
+      </div>
+      <div class="project-content">
+        <h3>Corporate Service Website: Structure & UX</h3>
+        <p>Analyzed business goals, structured service catalog architecture, and designed a user-friendly web interface for a construction company.</p>
+        <div class="project-tags">
+          <span>Figma</span>
+          <span>Information Architecture</span>
+          <span>UI/UX</span>
+        </div>
+        <a href="https://www.figma.com/design/ZBz3S7QGw1v6T63gXR7XGy/%D0%A1%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%BE-%D0%B1%D0%B0%D1%81%D1%81%D0%B5%D0%B9%D0%BD%D0%BE%D0%B2?node-id=0-1&t=dI8a1WZPKz3tWaqs-1" target="_blank" class="project-link">View Case →</a>
+      </div>
+    </article>
+    <article class="project-card">
+      <div class="project-img">
+        <img src="./assets/images/project-2.png" alt="Business Process Modeling">
+      </div>
+      <div class="project-content">
+        <h3>Sales & Revenue Analytics Dashboard</h3>
+        <p>Defined key business metrics (KPIs), structured data visualization requirements, and prototyped an executive sales dashboard.</p>
+        <div class="project-tags">
+          <span>Data Analytics</span>
+          <span>KPIs</span>
+          <span>Dashboard Design</span>
+        </div>
+        <a href="https://www.figma.com/design/p8FszayE7mPuheBL9jFW7S/Usability-%D0%A4%D0%B0%D1%82%D1%8B%D1%85%D0%BE%D0%B2%D0%B0-%D0%92%D0%B5%D1%80%D0%BE%D0%BD%D0%B8%D0%BA%D0%B0-60122?node-id=0-1&t=prvJIhElcphY2s9B-1" target="_blank" class="project-link">View Case →</a>
+      </div>
+    </article>
 
-    <div class="contact-wrapper">
-    <section class="contact-col">
-        <div class="left-col">
-            <div class="details">
-            <i class="fa-solid fa-map-pin"></i><p class="contact-name">Address</p><a href="https://maps.app.goo.gl/rEaWSK9qTcrhGqJF9"><p>Belarus, Minsk</p></a></div>
-                <div class="details"><i class="fa-solid fa-phone"></i><p class="contact-name">Phone</p><a href="callto:+375447072298">+375 (44) 707-22-98</a></div>
-              <div class="details"> <i class="fa-solid fa-inbox"></i><p class="contact-name">Email</p><a href="mailto:veronika20112000@gmail.com">veronika20112000@gmail.com</a></div>
+    <article class="project-card">
+      <div class="project-img">
+        <img src="./assets/images/project-3.png" alt="Personal Portfolio Website">
+      </div>
+      <div class="project-content">
+        <h3>AI ChatChat: Mobile App Concept & Flows</h3>
+        <p>Created user scenarios, prompt categorization logic, and interactive mobile UI prototypes for an AI assistant application.</p>
+        <div class="project-tags">
+          <span>Mobile UX</span>
+          <span>User Flows</span>
+          <span>Product Design</span>
         </div>
-   <div class="right-col">
-    <div class="topic-text">Send me a message</div>
-      <p>If you want to cooperate or any help for your business, you can send me message from here. It's my pleasure to help you.</p>
+        <a href="https://www.figma.com/design/JLMCDw6Xr24DILuwTwilrv/ChatChat-App---%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5-%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5?node-id=0-1&t=KU8oDyceD12y4Wqm-1" target="_blank" class="project-link">View Case →</a>
+      </div>
+    </article>
+  </div>
       
-    <form action="#">
-        <div class="input-box">
-          <input type="text" placeholder="Enter your name">
-        </div>
-        <div class="input-box">
-          <input type="email" placeholder="Enter your email">
-        </div>
-        <div class="input-box message-box">
-          <textarea placeholder="Enter your message"></textarea>
-        </div>
-        <div class="button">
-          <input type="submit" value="Send Now">
-        </div>
-    </form>
-    </div>
     </section>
-    </div>
-  </main>
-  <footer>
-    <div class="footer">
-    <a class="logo-footer" href="#">VERONIKA FATYKHAVA</a>
+    <div id="contact" class="contact-wrapper">
+  <section class="contact-card">
+    <h3 class="topic-text">Send me a message</h3>
+    <p>If you want to cooperate or need help for your business, you can send me a message from here. It's my pleasure to help you.</p>
+
+    <form action="#" class="contact-form">
+      <div class="input-box">
+        <input type="text" placeholder="Enter your name" required>
+      </div>
+      <div class="input-box">
+        <input type="email" placeholder="Enter your email" required>
+      </div>
+      <div class="input-box">
+        <textarea placeholder="Enter your message" required></textarea>
+      </div>
+      <button type="submit" class="btn-submit">Send Now</button>
+    </form>
+  </section>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-top">
+      <a class="logo-footer" href="#">VERONIKA FATYKHAVA</a>
+
+      <nav>
         <ul class="nav-links-footer">
-            <li><a href="#">home</a></li>
-            <li><a href="#">about</a></li>
-            <li><a href="#">portfolio</a></li>
+          <li><a href="#about">about</a></li>
+          <li><a href="#skills">skills</a></li>
+          <li><a href="#experience">experience</a></li>
+          <li><a href="#portfolio">portfolio</a></li>
         </ul>
-        </div>
-  </footer>
+      </nav>
+
+      <div class="footer-socials">
+        <a href="https://t.me" target="_blank" aria-label="Telegram">
+          <i class="fa-brands fa-telegram"></i>
+        </a>
+        <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="https://github.com" target="_blank" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-contacts">
+      <a href="https://maps.app.goo.gl/TicNufUaKqxk2aqWA" target="_blank">
+        <i class="fa-solid fa-map-pin"></i> Belarus, Minsk
+      </a>
+      <a href="tel:+375447072298">
+        <i class="fa-solid fa-phone"></i> +375 (44) 707-22-98
+      </a>
+      <a href="mailto:veronika20112000@gmail.com">
+        <i class="fa-solid fa-inbox"></i> veronika20112000@gmail.com
+      </a>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Veronika Fatykhava. Junior Business Analyst.</p>
+    </div>
+  </div>
+</footer>
 </body>
 </html>
