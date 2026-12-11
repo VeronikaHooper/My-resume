@@ -14,22 +14,24 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
       <link rel="stylesheet" href="./css/all.min.css">
 <link rel="stylesheet" href="./styles/main.css">
+<script src="./scripts/main.js" defer></script>
         
 </head>
 <body>
+ <div class="menu-overlay" id="menuOverlay"></div>
 <div class="hero-wrapper">
     <div class="hero-card">
     <header class="card-header">
     <a class="logo" href="#">VERONIKA FATYKHAVA</a>
-    <input type="checkbox" id="menu-toggle" class="menu-toggle">
-  <label for="menu-toggle" class="burger-btn" aria-label="Toggle menu">
+    
+ <button type="button" class="burger-btn" id="burgerBtn" aria-label="Toggle menu">
     <span></span>
     <span></span>
     <span></span>
-  </label>
-    <nav class="main-nav">
+  </button>
+    <nav id="mainNav" class="main-nav">
         <ul class="nav-links">
-            <li><a href="#about">about</a></li>
+          <li><a href="#about">about</a></li>
           <li><a href="#skills">skills</a></li>
           <li><a href="#experience">experience</a></li>
           <li><a href="#portfolio">portfolio</a></li>
@@ -106,31 +108,31 @@
             <tr>
                 <td class="period">2026 - now</td>
                 <td><strong>Business analysis courses</strong>
-                <span class="badge badge-study">Learning</span></td>
+                <span class="status-badge badge-study">Learning</span></td>
                 <td>Business Analyst (requirements analysis, process analysis, documentation)</td>
             </tr>
             <tr>
                 <td class="period">2024 - now</td>
                 <td><strong>Rakuten Viber</strong>
-                <span class="badge badge-work">Work experience</span></td>
+                <span class="status-badge badge-work">Work experience</span></td>
                 <td>Validation Specialist (data verification and validation, quality control)</td>
             </tr>
             <tr>
                 <td class="period">2024 – now</td>
                 <td><strong>Web development and design courses</strong>
-                <span class="badge badge-study">Learning</span></td>
+                <span class="status-badge badge-study">Learning</span></td>
                 <td>Web design (UI/UX) and frontend layout (HTML5, CSS3)</td>
             </tr>
             <tr>
                 <td class="period">2023 - 2024</td>
                 <td><strong>PocketFinance</strong>
-                <span class="badge badge-work">Work experience</span></td>
+                <span class="status-badge badge-work">Work experience</span></td>
                 <td>Customer Support Specialist & SMM (user support, social media management)</td>
             </tr>
             <tr>
                 <td class="period">2018 – 2023</td>
                 <td><strong>Minsk State Linguistic University</strong>
-                <span class="badge badge-edu">Graduated</span></td>
+                <span class="status-badge badge-edu">Graduated</span></td>
                 <td>Linguist, English language teacher</td>
             </tr>
         </tbody>
