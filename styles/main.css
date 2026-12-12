@@ -3,8 +3,7 @@
 *{
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
-    
+  box-sizing: border-box; 
 }
 
 html {
@@ -35,8 +34,6 @@ h2{
   margin: 0 auto;
   padding: 56px 72px;
 }
-
-
 
 /* === HEADER & NAV === */
 
@@ -141,7 +138,7 @@ h2{
 }
 
 .description {
- max-width: 440px;
+  max-width: 440px;
   font-size: 14px;
   line-height: 1.65;
   color: #555555;
@@ -360,7 +357,6 @@ h2{
   padding: 2px 8px;
   border-radius: 50px;
   margin: 8px 0;
-  vertical-align: middle;
 }
 
 .badge-work {
@@ -518,6 +514,7 @@ h2{
 }
 .input-box input,
 .input-box textarea {
+  height: 48px;
   width: 100%;
   font-family: inherit;
   font-size: 14px;
@@ -528,10 +525,6 @@ h2{
   padding: 14px 16px;
   outline: none;
   transition: border-color 0.2s ease, background-color 0.2s ease;
-}
-
-.input-box input {
-  height: 48px;
 }
 
 .input-box textarea {
@@ -566,6 +559,25 @@ h2{
 
 /* === FOOTER === */
 
+.footer-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.site-footer {
+  background-color: #790924;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 48px 24px 32px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 32px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
 .footer-contacts {
   display: flex;
   justify-content: center;
@@ -589,25 +601,6 @@ h2{
   color: #ffffff;
   text-decoration: underline;
   text-underline-offset: 4px;
-}
-
-.site-footer {
-  background-color: #790924;
-  border-top: 1px solid rgba(255, 255, 255, 0.15);
-  padding: 48px 24px 32px;
-}
-
-.footer-container {
-  max-width: 1100px;
-  margin: 0 auto;
-}
-
-.footer-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding-bottom: 32px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .logo-footer {
@@ -637,7 +630,6 @@ h2{
   text-decoration: underline;
   text-underline-offset: 6px;
 }
-
 
 .footer-socials {
   display: flex;
